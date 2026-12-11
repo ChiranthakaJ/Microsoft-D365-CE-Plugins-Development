@@ -427,3 +427,32 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Added by CSJ on 11/09/2026
+# ====================================================================
+# Power Platform & Dataverse Additions
+# ====================================================================
+# Strong-name signing keys
+*.snk
+*.pfx
+
+# PAC CLI downloaded tools (pac tool prt, pac tool crmsvcutil, etc.)
+tools/
+.tools/
+pac-tools/
+
+# Power Platform CLI local auth profiles & caches
+.powerplatform/
+pac-auth.json
+*.auth.json
+
+# ModelBuilder caches (keep generated .cs files)
+*.modelbuilder.cache
+*.modelbuilder.log
+
+# Solution unpack / temporary deployment artifacts
+*.zip
+*.cdsproj.user
+
+# Azure Functions local runtime settings (for offloaded consumers)
+local.settings.json
